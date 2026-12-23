@@ -2,7 +2,7 @@
 <h1 align="center">MyMoney</h1>
 <p align="center">Budget mensuel et suivi de l’épargne, sur ton Mac.<br>Gratuite. macOS 14 ou plus récent.</p>
 
-> **Première version bientôt disponible.** Il n’y a encore rien à télécharger.
+<p align="center"><a href="https://github.com/aloisbalaguer-spec/MyMoney-app/releases/latest/download/MyMoney.dmg"><b>Télécharger pour Mac</b></a> · <a href="https://aloisbalaguer-spec.github.io/MyMoney-app/">Guide d’installation</a></p>
 
 ## Installer
 
@@ -21,4 +21,4 @@ Elles se téléchargent seules et s’installent quand tu quittes MyMoney.
 
 Elles restent sur ton Mac, et dans ton iCloud Drive s’il est activé.
 
-Ce dépôt contient l’app et son guide d’installation. Le code source n’est pas publié.
+Ce dépôt contient l’app et son guide d’installation. Le code source n’est pas publié. MyMoney utilise [Sparkle](https://sparkle-project.org) pour ses mises à jour.
